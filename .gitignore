@@ -1,0 +1,49 @@
+# ===== Brainstorming companion =====
+.superpowers/
+
+# ===== Java / Maven =====
+backend/target/
+backend/.gradle/
+*.class
+*.jar
+*.war
+hs_err_pid*
+
+# ===== Node / Vite / React =====
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+frontend/blob-report/
+frontend/playwright/.cache/
+
+# ===== Env / Secrets =====
+.env
+.env.local
+.env.*.local
+ops/.env
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+logs/
+backend/logs/
+
+# ===== Build artifacts =====
+*.tgz
+*.tar.gz
