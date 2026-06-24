@@ -1,6 +1,9 @@
 # ===== Brainstorming companion =====
 .superpowers/
 
+# ===== Claude Code local config =====
+.claude/
+
 # ===== Java / Maven =====
 backend/target/
 backend/.gradle/
